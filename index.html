@@ -1,0 +1,570 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mehrab Hussain Zuhan | EEE Researcher</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav" id="nav">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-logo">MHZ</a>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#research">Research</a></li>
+        <li><a href="#publications">Publications</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#future-work">Future Work</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button class="nav-toggle" id="navToggle">&#9776;</button>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero-bg-line"></div>
+    <div class="hero-content">
+      <div class="hero-photo-wrap">
+        <img src="images/profile-photo.jpg" alt="Mehrab Hussain Zuhan" class="hero-photo" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+        <div class="hero-photo-placeholder">MHZ</div>
+      </div>
+      <div class="hero-text">
+        <p class="hero-tag">Electrical &amp; Electronic Engineering</p>
+        <h1 class="hero-name">Mehrab Hussain<br /><em>Zuhan</em></h1>
+        <p class="hero-sub">Research Assistant, EARL Research Network &middot; Leading University, Sylhet</p>
+        <p class="hero-desc">Working at the intersection of machine learning, power systems, and renewable energy. Four IEEE publications in 2025. Focused on intelligent forecasting, digital twin modeling, and data-driven energy solutions for emerging grid contexts.</p>
+        <div class="hero-tags">
+          <span>Data Science</span>
+          <span>Power Systems</span>
+          <span>Renewable Energy</span>
+          <span>Machine Learning</span>
+          <span>Digital Twin</span>
+        </div>
+        <div class="hero-actions">
+          <a href="#contact" class="btn-primary">Get in Touch</a>
+          <a href="#publications" class="btn-secondary">View Publications</a>
+        </div>
+      </div>
+    </div>
+    <div class="hero-scroll">scroll</div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section" id="about">
+    <div class="container">
+      <div class="section-label">01 / About</div>
+      <div class="about-grid">
+        <div class="about-text">
+          <h2 class="section-title">Background &amp;<br /><em>Research Identity</em></h2>
+          <p>I am a graduate in Electrical and Electronic Engineering from Leading University, Sylhet (CGPA 3.86/4.00, 3rd in batch), currently serving as a Research Assistant at EARL (Energy, AI &amp; Research Lab) Research Network since August 2024.</p>
+          <p>My undergraduate thesis developed Digital Twin Models for Real-Time Control and Load Forecasting, integrating data-driven modeling with intelligent control strategies. This work sits at the core of my research identity: bridging computational intelligence with physical energy infrastructure.</p>
+          <p>In 2025, I contributed to four IEEE conference publications covering hybrid ML-NLP systems, energy forecasting with transfer learning and metaheuristic optimization, multiclass fault analysis in multilevel inverters, and data-driven fault classification in single-phase inverter systems.</p>
+          <p>I hold an IELTS score of 7.0 (2023) and am actively pursuing funded MS/PhD opportunities in the US, focusing on the intersection of artificial intelligence and renewable energy systems.</p>
+          <div class="about-stats">
+            <div class="stat">
+              <span class="stat-num">4</span>
+              <span class="stat-lbl">IEEE Publications</span>
+            </div>
+            <div class="stat">
+              <span class="stat-num">3.86</span>
+              <span class="stat-lbl">CGPA / 4.00</span>
+            </div>
+            <div class="stat">
+              <span class="stat-num">3rd</span>
+              <span class="stat-lbl">in Batch</span>
+            </div>
+            <div class="stat">
+              <span class="stat-num">7.0</span>
+              <span class="stat-lbl">IELTS Score</span>
+            </div>
+          </div>
+        </div>
+        <div class="about-side">
+          <div class="about-photo-wrap">
+            <img src="images/about-photo.jpeg" alt="At the substation" class="about-photo" onerror="this.style.display='none';" />
+          </div>
+          <div class="about-skills">
+            <h4>Technical Skills</h4>
+            <div class="skill-tags">
+              <span>Python</span><span>MATLAB</span><span>Simulink</span><span>TensorFlow</span>
+              <span>Scikit-learn</span><span>XGBoost</span><span>LSTM</span><span>OpenDSS</span>
+              <span>Arduino</span><span>Raspberry Pi</span><span>LT Spice</span><span>Proteus</span>
+              <span>Power World</span><span>PCB Design</span><span>GeoPandas</span><span>C</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RESEARCH FOCUS -->
+  <section class="section section-alt" id="research">
+    <div class="container">
+      <div class="section-label">02 / Research Focus</div>
+      <h2 class="section-title">Core Research<br /><em>Domains</em></h2>
+      <div class="research-grid">
+        <div class="research-card">
+          <div class="research-icon">&#9651;</div>
+          <h3>Energy load Forecasting</h3>
+          <p>Development of hybrid ML/DL forecasting pipelines combining LSTM-based temporal learning with gradient boosting residual correction. Work includes transfer learning adaptation of pretrained models to regional grids with limited historical data, using metaheuristic optimization (Grid Search and Particle Swarm Optimization) for hyperparameter tuning.</p>
+        </div>
+        <div class="research-card">
+          <div class="research-icon">&#9633;</div>
+          <h3>Digital Twin Modeling</h3>
+          <p>Real-time digital twin architectures for power systems enabling continuous synchronization between physical assets and their virtual counterparts. Undergraduate thesis work focused on integrating data-driven state estimation with intelligent control for dynamic load forecasting and grid-level decision support.</p>
+        </div>
+        <div class="research-card">
+          <div class="research-icon">&#9675;</div>
+          <h3>Power Electronics Fault Diagnostics</h3>
+          <p>Data-driven fault classification in inverter systems using supervised ML over physics-informed feature sets extracted via MATLAB/Simulink. Research spans single-phase and multilevel (NPC and CHB) topologies, with structured feature engineering across time-domain, frequency, wavelet, and topology-aware indicators.</p>
+        </div>
+        <div class="research-card">
+          <div class="research-icon">&#9671;</div>
+          <h3>Intelligent NLP Systems for Engineering</h3>
+          <p>Design of hybrid ML-NLP voice assistants integrating SentenceTransformer embeddings, TF-IDF, and classification models for low-resource edge deployment. Research addresses intent classification, offline-first operation on Raspberry Pi, and selective LLM integration for open-domain query handling.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PUBLICATIONS -->
+  <section class="section" id="publications">
+    <div class="container">
+      <div class="section-label">03 / Publications</div>
+      <h2 class="section-title">IEEE Publications<br /><em>2025</em></h2>
+      <p class="section-intro">Four peer-reviewed conference publications accepted at IEEE venues in 2025, spanning energy systems, power electronics, and intelligent systems research.</p>
+
+      <div class="pub-list">
+
+        <div class="pub-item">
+          <div class="pub-number">01</div>
+          <div class="pub-body">
+            <div class="pub-venue">11th IEEE International WIE Conference on Electrical and Computer Engineering (WIECON-ECE 2025) &middot; December 21, 2025</div>
+            <h3 class="pub-title">Hybrid Transfer Learning with Dual-Stage Metaheuristic Optimization: A Comparative Study on Regional Energy Forecasting</h3>
+            <div class="pub-detail">
+              <p>This paper addresses a critical data scarcity and domain adaptation challenge in regional energy forecasting for developing-world grid contexts. A pretrained three-layer LSTM model, originally trained on the Australia East Power (AEP) dataset, was fine-tuned for the Sylhet regional grid to mitigate the absence of sufficient local historical records. The framework integrates two optimization stages: Grid Search for stable architectural parameter selection and Particle Swarm Optimization (PSO) for performance-sensitive hyperparameter refinement.</p>
+              <p>An online learning module was further incorporated, enabling the model to adapt continuously to evolving regional demand patterns without full retraining. The combined offline-online pipeline demonstrated improved forecasting robustness under shifting load conditions. This work directly addresses the infrastructure gap in energy planning for Tier-2 cities in South Asia, where data scarcity limits the utility of conventional deep learning approaches.</p>
+              <div class="pub-keywords">
+                <span>Transfer Learning</span><span>LSTM</span><span>Particle Swarm Optimization</span><span>Energy Forecasting</span><span>Online Learning</span><span>Regional Grid</span>
+              </div>
+            </div>
+            <button class="pub-toggle" onclick="togglePub(this)">Read more</button>
+          </div>
+        </div>
+
+        <div class="pub-item">
+          <div class="pub-number">02</div>
+          <div class="pub-body">
+            <div class="pub-venue">11th IEEE International WIE Conference on Electrical and Computer Engineering (WIECON-ECE 2025) &middot; December 22, 2025</div>
+            <h3 class="pub-title">Cross Topology Multiclass Fault Analysis in Multilevel Inverters: Topology Driven ML Performance</h3>
+            <div class="pub-detail">
+              <p>Multilevel inverters are foundational to grid-connected renewable energy systems, yet fault behavior varies significantly with topology, complicating the design of unified diagnostic frameworks. This study conducted a cross-topology multiclass fault classification study across 5-level, three-phase Neutral-Point-Clamped (NPC) and Cascaded H-Bridge (CHB) inverter architectures using a unified 37-class open-circuit fault dataset generated in MATLAB/Simulink.</p>
+              <p>Structured feature engineering was performed across time-domain statistics, frequency-domain descriptors, wavelet decomposition coefficients, and topology-aware diagnostic indicators. A consistent training and validation framework evaluated four ML classifiers, including SVM-RBF, Random Forest, KNN, and XGBoost, enabling controlled comparison of topology-driven variations in fault behavior and classifier sensitivity. Findings clarify how topology architecture affects the separability of fault classes and the reliability of ML-based diagnostics, with direct implications for condition monitoring in grid-tied inverter systems.</p>
+              <div class="pub-keywords">
+                <span>Multilevel Inverters</span><span>Fault Classification</span><span>NPC Topology</span><span>CHB Topology</span><span>XGBoost</span><span>Feature Engineering</span><span>Power Electronics</span>
+              </div>
+            </div>
+            <button class="pub-toggle" onclick="togglePub(this)">Read more</button>
+          </div>
+        </div>
+
+        <div class="pub-item">
+          <div class="pub-number">03</div>
+          <div class="pub-body">
+            <div class="pub-venue">6th IEEE International Conference on Telecommunications and Photonics (ICTP 2025) &middot; December 18, 2025</div>
+            <h3 class="pub-title">Comparative Evaluation of Hybrid ML-NLP Voice Assistant with Dual-Embedding and OpenAI Integration</h3>
+            <div class="pub-detail">
+              <p>This paper presents a hybrid ML-NLP voice assistant system designed for departmental deployment in resource-constrained environments. The system integrates SentenceTransformer embeddings with Logistic Regression and SVM classifiers alongside TF-IDF with Multinomial Naive Bayes for comparative evaluation across nine intent categories, addressing both high-accuracy semantic classification and lightweight inference requirements.</p>
+              <p>A fuzzy entity matching module was incorporated to improve robustness against typographical variations common in voice-to-text transcription. The system was deployed on Raspberry Pi 4 using an offline-first architecture, with selective GPT-3.5 integration reserved for open-domain queries to minimize API cost and preserve user privacy. The SVM-SentenceTransformer configuration achieved the best classification accuracy, demonstrating strong semantic separation and practical edge-deployment feasibility. This work contributes to accessible AI infrastructure for academic institutions in low-bandwidth environments.</p>
+              <div class="pub-keywords">
+                <span>NLP</span><span>Voice Assistant</span><span>SentenceTransformer</span><span>Edge Deployment</span><span>Raspberry Pi</span><span>Intent Classification</span><span>Hybrid ML</span>
+              </div>
+            </div>
+            <button class="pub-toggle" onclick="togglePub(this)">Read more</button>
+          </div>
+        </div>
+
+        <div class="pub-item">
+          <div class="pub-number">04</div>
+          <div class="pub-body">
+            <div class="pub-venue">IEEE CS BDC Summer Symposium 2025 &middot; July 18, 2025</div>
+            <h3 class="pub-title">Data-Driven Fault Classification in Single-Phase Inverters Using Simulink and Machine Learning Techniques</h3>
+            <div class="pub-detail">
+              <p>Accurate and timely fault detection in single-phase inverter systems is critical to the reliability of distributed energy resources. This study developed a data-driven fault classification framework using MATLAB/Simulink for high-fidelity simulation of fault scenarios, generating a structured dataset across multiple fault types and operating conditions. Supervised machine learning classifiers were trained and evaluated with a focus on feature extraction methodology and comparative model performance.</p>
+              <p>The study systematically assessed the discriminative power of time-domain and frequency-domain features extracted from simulated fault signals, establishing a reproducible baseline for single-phase inverter diagnostics. The work provides a foundation for scalable, physics-informed ML diagnostic systems applicable to residential solar inverter systems and small-scale distributed generation, addressing a gap in accessible fault detection tooling for lower-complexity single-phase architectures.</p>
+              <div class="pub-keywords">
+                <span>Single-Phase Inverter</span><span>Fault Detection</span><span>MATLAB/Simulink</span><span>Machine Learning</span><span>Distributed Energy Resources</span><span>Feature Extraction</span>
+              </div>
+            </div>
+            <button class="pub-toggle" onclick="togglePub(this)">Read more</button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FUTURE WORK / RESEARCH PROPOSAL -->
+  <section class="section section-alt" id="future-work">
+    <div class="container">
+      <div class="section-label">04 / Future Research</div>
+      <h2 class="section-title">Proposed Research<br /><em>Directions</em></h2>
+      <p class="section-intro">The following outlines a structured research agenda I am actively developing, centered on smart EV charging infrastructure for urban distribution grids in developing-world contexts.</p>
+
+      <div class="future-hero">
+        <div class="future-title-block">
+          <h3>Smart EV Charging Infrastructure Planning for Sylhet City</h3>
+          <p class="future-subtitle">Unsupervised Siting, LLM-Augmented Forecasting, G2V/V2G Simulation, and GPS-Integrated Anti-Theft Enforcement</p>
+        </div>
+        <div class="future-context">
+          <p>The rapid electrification of auto-rickshaws in Sylhet City is placing disproportionate stress on low-voltage distribution feeders while simultaneously creating an unregulated electricity theft problem. Studies on unmetered EV charging in South Asian urban grids estimate non-technical losses from illicit tapping at 8 to 15% of total feeder energy in affected zones. Bangladesh's National Electric Vehicle Policy 2023 demands a data-driven infrastructure plan capable of absorbing projected EV penetration without compromising grid stability or utility revenue integrity.</p>
+        </div>
+      </div>
+
+      <div class="future-components">
+        <div class="future-card">
+          <div class="future-num">I</div>
+          <h4>Unsupervised ML for Optimal Charging Station Siting</h4>
+          <p>Rather than relying on expert-defined scoring rules, this component applies unsupervised learning to objectively identify high-priority deployment zones. Spatial and socioeconomic features including population density, traffic flow intensity, existing feeder headroom, parking availability, and land-use classification will be extracted from LGED, BPDB distribution maps, and OpenStreetMap and processed using GeoPandas. K-Means and DBSCAN clustering with PCA-based dimensionality reduction will yield a data-driven site priority map with estimated peak demand per node, free from subjective weight assignments.</p>
+          <div class="future-tech"><span>K-Means</span><span>DBSCAN</span><span>PCA</span><span>GeoPandas</span><span>OpenStreetMap</span></div>
+        </div>
+
+        <div class="future-card">
+          <div class="future-num">II</div>
+          <h4>Hybrid ML Forecasting with LLM-Augmented Autonomous Query Interface</h4>
+          <p>A hybrid short-term and long-term load forecasting model combining LSTM for temporal sequence learning and XGBoost for residual correction will be trained on historical BPDB Sylhet zone hourly load data (2019 to 2024), with EV demand profiles superimposed under 10%, 25%, and 40% penetration scenarios. A Retrieval-Augmented Generation (RAG) layer will be integrated, indexing trained model outputs and scenario projections as a structured knowledge base. A locally deployed LLM will serve as a natural language interface, enabling utility operators to query the system through open-ended what-if scenarios without requiring manual data extraction, advancing the pipeline from a static tool to an interactive decision-support system.</p>
+          <div class="future-tech"><span>LSTM</span><span>XGBoost</span><span>RAG</span><span>LLM</span><span>Load Forecasting</span></div>
+        </div>
+
+        <div class="future-card">
+          <div class="future-num">III</div>
+          <h4>Real-World G2V/V2G Simulation for Bidirectional Grid Support</h4>
+          <p>A distribution-level power flow simulation will replicate realistic charging station operating conditions using MATLAB/Simulink or OpenDSS. The simulation models grid-to-vehicle (G2V) charging under normal demand conditions and activates vehicle-to-grid (V2G) discharge in response to feeder-level load shortfall events. Controlled dispatch strategies based on state-of-charge thresholds and real-time load imbalance signals will be compared against uncontrolled baselines. Simulation outputs will quantify peak shaving potential (target 12 to 18%), voltage profile improvement, and round-trip energy efficiency across G2V/V2G cycles.</p>
+          <div class="future-tech"><span>G2V/V2G</span><span>OpenDSS</span><span>MATLAB/Simulink</span><span>Power Flow</span><span>Peak Shaving</span></div>
+        </div>
+
+        <div class="future-card">
+          <div class="future-num">IV</div>
+          <h4>GPS-Integrated Smart Metering for Electricity Theft Detection</h4>
+          <p>A structured enforcement architecture will be designed to eliminate unmetered electricity consumption. Upon arrival at an accredited charging station, each vehicle is authenticated via RFID or QR-based scan. Energy dispensed per session is logged by a tamper-proof smart meter and transmitted over a secure IoT link (MQTT over LoRaWAN). An onboard GPS module records continuous location traces throughout vehicle operation. A central platform cross-validates total declared station energy intake against energy demand estimated from logged trip distance using vehicle-specific energy-per-kilometre coefficients. Persistent positive discrepancies flag high-confidence illicit tapping, surfaced through a dedicated mobile application for law enforcement.</p>
+          <div class="future-tech"><span>IoT</span><span>LoRaWAN</span><span>MQTT</span><span>GPS</span><span>Smart Metering</span><span>RFID</span></div>
+        </div>
+      </div>
+
+      <div class="future-contributions">
+        <h4>Expected Contributions</h4>
+        <ol>
+          <li>An unsupervised ML siting framework using multi-source spatial feature clustering for objective station placement in Sylhet City.</li>
+          <li>A hybrid LSTM-XGBoost forecasting model coupled with a RAG-based LLM interface enabling autonomous what-if scenario querying.</li>
+          <li>A G2V/V2G power flow simulation replicating real station supply-deficit conditions and quantifying bidirectional grid support benefits.</li>
+          <li>A GPS-integrated smart metering architecture with energy-mileage cross-validation logic and a law enforcement mobile application for theft detection.</li>
+        </ol>
+        <p class="future-note">This framework is directly applicable to Tier-2 cities across Bangladesh and comparable South Asian urban contexts, with alignment to Bangladesh's National EV Policy 2023.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="section" id="projects">
+    <div class="container">
+      <div class="section-label">05 / Projects</div>
+      <h2 class="section-title">Academic<br /><em>Projects</em></h2>
+      <div class="projects-grid">
+
+        <div class="project-card">
+          <div class="project-img-wrap">
+            <img src="images/era-robot.png" alt="ERA Evolving Robotic Assistant" onerror="this.parentElement.classList.add('no-img');" />
+            <div class="project-img-placeholder">ERA</div>
+          </div>
+          <div class="project-info">
+            <div class="project-date">Jun 2024 &ndash; Dec 2024</div>
+            <h3>ERA: Evolving Robotic Assistant</h3>
+            <p>An intelligent departmental assistant integrating Machine Learning and Natural Language Processing to automate academic and administrative query handling. Implemented a hybrid intent-classification architecture using sentence embeddings and TF-IDF models, deployed on Raspberry Pi with API-based response routing.</p>
+            <div class="project-tags"><span>ML</span><span>NLP</span><span>Raspberry Pi</span><span>Python</span></div>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-img-wrap">
+            <img src="images/vfd-module.png" alt="VFD Module" onerror="this.parentElement.classList.add('no-img');" />
+            <div class="project-img-placeholder">VFD</div>
+          </div>
+          <div class="project-info">
+            <div class="project-date">Jan 2023 &ndash; Jun 2023</div>
+            <h3>Industrial Motor Driving Module Using VFD</h3>
+            <p>Designed and implemented an industrial-level motor control module using a Variable Frequency Drive system to regulate motor speed under varying load conditions. The project focused on performance optimization, controlled acceleration and deceleration, and efficiency improvement in industrial motor operations.</p>
+            <div class="project-tags"><span>VFD</span><span>Motor Control</span><span>Industrial Systems</span></div>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-img-wrap">
+            <img src="images/power-factor-sim.png" alt="Power Factor Simulation" onerror="this.parentElement.classList.add('no-img');" />
+            <div class="project-img-placeholder">PF</div>
+          </div>
+          <div class="project-info">
+            <div class="project-date">Jul 2023 &ndash; Dec 2023</div>
+            <h3>Power Factor Improvement and Electric Bill Reduction Simulation</h3>
+            <p>Developed a simulation framework to analyze power factor correction techniques and evaluate their impact on energy efficiency and electricity cost reduction. The project focused on reactive power compensation strategies, system performance assessment, and optimization of power utilization through simulation-based modeling.</p>
+            <div class="project-tags"><span>MATLAB</span><span>Power Systems</span><span>Simulation</span></div>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-img-wrap">
+            <img src="images/pcb-kit.png" alt="PCB Lab Kit" onerror="this.parentElement.classList.add('no-img');" />
+            <div class="project-img-placeholder">PCB</div>
+          </div>
+          <div class="project-info">
+            <div class="project-date">Jan 2022 &ndash; Jun 2022</div>
+            <h3>Electronics Lab Kit Design with Custom PCB Modules</h3>
+            <p>Designed and developed a multi-module PCB-based Electronics Laboratory Board integrating fundamental analog circuit experiments including positive and negative clipper circuits, clamper circuits, full-wave rectifier, transformer analysis, and BJT switching characteristics. The project involved schematic design, PCB layout development, component integration, and system-level testing.</p>
+            <div class="project-tags"><span>PCB Design</span><span>Analog Circuits</span><span>Hardware</span></div>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-img-wrap">
+            <img src="images/lfr-robot.jpeg" alt="Line Following Robot" onerror="this.parentElement.classList.add('no-img');" />
+            <div class="project-img-placeholder">LFR</div>
+          </div>
+          <div class="project-info">
+            <div class="project-date">Apr 2022 &ndash; May 2022</div>
+            <h3>Line Following Robot (LFR)</h3>
+            <p>Designed and developed an autonomous Line Following Robot capable of real-time path tracking using an IR sensor array and Arduino-based control system. Implemented PID control for dynamic speed regulation and trajectory correction, significantly improving stability and precision during competitive robotics environments.</p>
+            <div class="project-tags"><span>Arduino</span><span>PID Control</span><span>Robotics</span></div>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-img-wrap">
+            <img src="images/transformer-kit.jpeg" alt="Transformer Testing Kit" onerror="this.parentElement.classList.add('no-img');" />
+            <div class="project-img-placeholder">TRX</div>
+          </div>
+          <div class="project-info">
+            <div class="project-date">Jan 2022 &ndash; Jun 2022</div>
+            <h3>Transformer Testing System for Performance Evaluation</h3>
+            <p>Designed and implemented a transformer testing setup to evaluate efficiency, voltage regulation, and operational performance under varying load conditions. The project focused on experimental measurement techniques, parameter analysis, and performance characterization to support instructional laboratory activities in electrical engineering.</p>
+            <div class="project-tags"><span>Power Systems</span><span>Lab Hardware</span><span>Performance Analysis</span></div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section class="section section-alt" id="experience">
+    <div class="container">
+      <div class="section-label">06 / Experience</div>
+      <h2 class="section-title">Professional<br /><em>Experience</em></h2>
+      <div class="exp-timeline">
+
+        <div class="exp-item">
+          <div class="exp-marker"></div>
+          <div class="exp-content">
+            <div class="exp-period">Aug 2024 &ndash; Present</div>
+            <h3>Research Assistant</h3>
+            <div class="exp-org">EARL (Energy, AI &amp; Research Lab) Research Network, Leading University, Sylhet</div>
+            <p>Engaged in structured academic research across Machine Learning, Deep Learning, Digital Twin Modeling, Energy Systems, and Voice Assistant Systems. Contributed to literature review, technical paper analysis, data collection, and research methodology development. Supported model development, simulation studies, experimental validation, and manuscript preparation for IEEE conference publication. Actively involved in knowledge exchange and continuous research skill development within interdisciplinary engineering domains.</p>
+            <div class="exp-highlight">4 IEEE Publications in 2025</div>
+            <div class="exp-img-wrap">
+              <img src="images/earl-lab.jpeg" alt="EARL Lab" onerror="this.style.display='none';" />
+            </div>
+          </div>
+        </div>
+
+        <div class="exp-item">
+          <div class="exp-marker"></div>
+          <div class="exp-content">
+            <div class="exp-period">Jun 2024 &ndash; Dec 2024</div>
+            <h3>Robotics Mentor</h3>
+            <div class="exp-org">Leading University, Sylhet</div>
+            <p>Served as a semester-long mentor at the Leading University EEE department, supporting junior students in designing robotics projects, strengthening their technical skills, and preparing for various competitions. Guided teams through hardware implementation, control system design, and competition strategy.</p>
+            <div class="exp-img-wrap">
+              <img src="images/mentor.jpeg" alt="Mentorship" onerror="this.style.display='none';" />
+            </div>
+          </div>
+        </div>
+
+        <div class="exp-item">
+          <div class="exp-marker"></div>
+          <div class="exp-content">
+            <div class="exp-period">Feb 2024 &middot; 1 month</div>
+            <h3>Industrial Training, Electrical &amp; Mechanical Systems</h3>
+            <div class="exp-org">Training Institute for Chemical Industries (TICI), BCIC, Ghorashal, Polash, Dhaka</div>
+            <p>Completed a 14-day intensive industrial training program under Bangladesh Chemical Industries Corporation (BCIC), gaining hands-on exposure to electrical and mechanical industrial systems. Acquired practical understanding of industrial power distribution, motor control mechanisms, safety systems, and operational maintenance procedures in large-scale chemical processing environments.</p>
+            <div class="exp-img-wrap">
+              <img src="images/tici-training.jpeg" alt="TICI Training" onerror="this.style.display='none';" />
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <h2 class="section-title" style="margin-top: 5rem;">Leadership &amp;<br /><em>Volunteering</em></h2>
+      <div class="vol-grid">
+        <div class="vol-card">
+          <div class="vol-img-wrap">
+            <img src="images/ieee-branch.jpg" alt="IEEE Student Branch" onerror="this.parentElement.classList.add('no-img');" />
+            <div class="vol-img-placeholder">IEEE</div>
+          </div>
+          <div class="vol-info">
+            <div class="vol-period">Sep 2024 &ndash; Jan 2026</div>
+            <h4>Secretary General</h4>
+            <div class="vol-org">IEEE Leading University Student Branch (IEEE LUSB)</div>
+            <p>Programs organized and coordinated:</p>
+            <ul>
+            <li>Workshop on Research for Undergraduate Students: Overcoming Challenges, Seizing Opportunities, and Mastering Data Visualization</li>
+            <li>Solving the Problem of Electric Field Mapping in Wide Bandgap Semiconductor Devices: State of the Art and Future Prospects</li>
+            <li>Scholarship Awarding Ceremony: Frontier Technology Skills</li>
+            <li>IEEE Young Professionals Bangladesh Talk Series 2025</li>
+            <li>IEEE IdeaScape 2025</li>
+            <li>LU EEE Carnival 2026</li>
+          </ul>
+          </div>
+        </div>
+        <div class="vol-card">
+          <div class="vol-img-wrap">
+            <img src="images/electronics-club.jpg" alt="Electronics Club" onerror="this.parentElement.classList.add('no-img');" />
+            <div class="vol-img-placeholder">LUEC</div>
+          </div>
+          <div class="vol-info">
+            <div class="vol-period">Sep 2024 &ndash; Jan 2026</div>
+            <h4>Organizing Secretary</h4>
+            <div class="vol-org">Leading University Electronics Club (LUEC)</div>
+            <p>Coordinated and managed university-level technical programs and engineering events including ELECTROFUSION 2024 and LU EEE Carnival 2026. Contributed to robotics-focused activities by guiding and supporting students in technical project development and competition preparation. Oversaw event planning, technical coordination, and execution of engineering-centered competitive programs.</p>
+          </div>
+        </div>
+      </div>
+
+      <h2 class="section-title" style="margin-top: 5rem;">Honors &amp;<br /><em>Awards</em></h2>
+      <div class="awards-list">
+        <div class="award-item">
+          <div class="award-img-wrap">
+            <img src="images/ewu-robofest.png" alt="EWU RoboFest 2024" onerror="this.style.display='none';" />
+          </div>
+          <div class="award-info">
+            <div class="award-date">Jul 2024</div>
+            <h4>Participant, Robo Soccer</h4>
+            <p>EWU National RoboFest 2024, organized by East West University Robotics Club. Competed in the Robo Soccer segment of Prime Bank Presents EWU National RoboFest 2024.</p>
+          </div>
+        </div>
+        <div class="award-item">
+          <div class="award-img-wrap">
+            <img src="images/runner-up-cert.jpeg" alt="Runner Up Certificate" onerror="this.style.display='none';" />
+          </div>
+          <div class="award-info">
+            <div class="award-date">Jan 2024</div>
+            <h4>Runner-Up, Robo Soccer Competition</h4>
+            <p>Electrofusion 2024, organized by Leading University Electronics Club (LUEC). Awarded Runner-Up position among competing university teams.</p>
+          </div>
+        </div>
+        <div class="award-item">
+          <div class="award-img-wrap">
+            <img src="images/mechcellence.jpeg" alt="MechCellence 2023" onerror="this.style.display='none';" />
+          </div>
+          <div class="award-info">
+            <div class="award-date">Feb 2023</div>
+            <h4>Participant, Robo Soccer</h4>
+            <p>ISPahani Presents MechCellence 1.0, a national-level inter-university engineering competition organized by AUST Mechanical Society.</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section class="section" id="education">
+    <div class="container">
+      <div class="section-label">07 / Education</div>
+      <h2 class="section-title">Academic<br /><em>Background</em></h2>
+      <div class="edu-list">
+        <div class="edu-item">
+          <div class="edu-year">2025</div>
+          <div class="edu-content">
+            <h3>Bachelor of Science in Electrical and Electronic Engineering</h3>
+            <div class="edu-org">Leading University, Sylhet, Bangladesh</div>
+            <p>CGPA 3.86 out of 4.00 &middot; 3rd Place in 35th Batch</p>
+            <p>Thesis: Digital Twin Models for Real-Time Control and Load Forecasting</p>
+          </div>
+        </div>
+        <div class="edu-item">
+          <div class="edu-year">2020</div>
+          <div class="edu-content">
+            <h3>Higher Secondary Certificate (HSC) in Science</h3>
+            <div class="edu-org">Scholarshome Shahi Eidgah Campus, Sylhet, Bangladesh</div>
+            <p>GPA 5.00 out of 5.00</p>
+          </div>
+        </div>
+        <div class="edu-item">
+          <div class="edu-year">2018</div>
+          <div class="edu-content">
+            <h3>Secondary School Certificate (SSC) in Science</h3>
+            <div class="edu-org">Blue Bird School and College, Sylhet, Bangladesh</div>
+            <p>GPA 4.89 out of 5.00</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section section-alt" id="contact">
+    <div class="container">
+      <div class="section-label">08 / Contact</div>
+      <h2 class="section-title">Get in<br /><em>Touch</em></h2>
+      <p class="section-intro">I am actively seeking funded MS/PhD opportunities in AI, renewable energy, and power systems. I welcome conversations with prospective supervisors and collaborators.</p>
+      <div class="contact-grid">
+        <div class="contact-item">
+          <div class="contact-label">Email</div>
+          <a href="mailto:mehrab.hussain.zuhan@gmail.com" class="contact-val">mehrab.hussain.zuhan@gmail.com</a>
+        </div>
+        <div class="contact-item">
+          <div class="contact-label">Phone</div>
+          <a href="tel:+8801704572297" class="contact-val">+880 1704572297</a>
+          <span class="contact-note">Update with your number</span>
+        </div>
+        <div class="contact-item">
+          <div class="contact-label">LinkedIn</div>
+          <a href="www.linkedin.com/in/mehrab-hussain-zuhan-1b3617379" target="_blank" class="contact-val">www.linkedin.com/in/mehrab-hussain-zuhan-1b3617379</a>
+          <span class="contact-note">Update with your exact LinkedIn URL</span>
+        </div>
+        <div class="contact-item">
+          <div class="contact-label">Location</div>
+          <span class="contact-val">Sylhet, Bangladesh</span>
+        </div>
+        <div class="contact-item">
+          <div class="contact-label">IELTS</div>
+          <span class="contact-val">7.0 (2023)</span>
+        </div>
+        <div class="contact-item">
+          <div class="contact-label">Research Gate / Google Scholar</div>
+          <span class="contact-val contact-note">Add your profiles here when available</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <p class="footer-name">Mehrab Hussain Zuhan</p>
+        <p class="footer-copy">Research Assistant, EARL Research Network &middot; Leading University, Sylhet &middot; Bangladesh</p>
+        <p class="footer-copy" style="margin-top: 0.5rem; opacity: 0.4; font-size: 0.75rem;">&#169; 2025 Mehrab Hussain Zuhan</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
